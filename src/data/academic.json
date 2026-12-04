@@ -1,0 +1,163 @@
+{
+  "publications": [
+    {
+      "title": "Under Review",
+      "papers": [
+        {
+          "title": "GLARE: Global and Local Reconstruction for Time Series Forecasting with Exogenous Variables",
+          "authors": [
+            "Seungha Hong",
+            "Hwanjo Yu"
+          ],
+          "venue": ""
+        },
+        {
+          "title": "SpecMix: Spectral Channel Mixing for Time Series Forecasting with Exogenous Variables",
+          "authors": [
+            "Seungha Hong",
+            "Sanghwan Jang",
+            "Suyeon Kim",
+            "Sukang Chae",
+            "Hwanjo Yu"
+          ],
+          "venue": ""
+        }
+      ]
+    },
+    {
+      "title": "2026",
+      "papers": [
+        {
+          "title": "Periodicity-aware Learning for Time Series Analysis",
+          "authors": [
+            "Seungha Hong"
+          ],
+          "venue": "Doctoral dissertation, POSTECH"
+        },
+        {
+          "title": "Dynamic Spectral Decoupling for Time-Series Forecasting",
+          "authors": [
+            "Jaehyung Lee",
+            "Seungha Hong",
+            "Seongje Lee",
+            "Suyeon Kim",
+            "Seongku Kang",
+            "Hwanjo Yu"
+          ],
+          "venue": "CIKM 2026"
+        },
+        {
+          "title": "Dynamic Multi-period Experts for Online Time Series Forecasting",
+          "authors": [
+            "Seungha Hong",
+            "Sukang Chae",
+            "Suyeon Kim",
+            "Sanghwan Jang",
+            "Hwanjo Yu"
+          ],
+          "venue": "WWW 2026"
+        },
+        {
+          "title": "Harmonic Dataset Distillation for Time Series Forecasting",
+          "authors": [
+            "Seungha Hong",
+            "Sanghwan Jang",
+            "Wonbin Kweon",
+            "Suyeon Kim",
+            "Gyuseok Lee",
+            "Hwanjo Yu"
+          ],
+          "venue": "AAAI 2026"
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "Ph.D. Candidate, Graduate School of Artificial Intelligence",
+      "date": "Mar. 2021 – Present",
+      "detail": "POSTECH · Advisor: Prof. Hwanjo Yu · Expected graduation: Feb. 2027"
+    },
+    {
+      "title": "B.S. in Computer Science and Engineering",
+      "date": "Mar. 2016 – Feb. 2021",
+      "detail": "POSTECH · Magna cum laude"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Kakao Corp.",
+      "date": "Jul. 2019 – Dec. 2019",
+      "detail": "Intern, Recommendation Team"
+    },
+    {
+      "title": "EXEM Inc.",
+      "date": "Jul. 2017 – Aug. 2017",
+      "detail": "Intern"
+    }
+  ],
+  "honors": [
+    {
+      "title": "Shin-Il Chun Scholarship",
+      "date": "2018, 2021",
+      "detail": "4,000 USD"
+    },
+    {
+      "title": "Exchange Student Scholarship for Charles University (Czech Republic)",
+      "date": "2020",
+      "detail": "2,000 USD (POSTECH), 4,000 USD (Woori Bank)"
+    },
+    {
+      "title": "PAMTIP Scholarship",
+      "date": "2017",
+      "detail": "2,000 USD (POSTECH)"
+    },
+    {
+      "title": "Global Leadership Program",
+      "date": "2016 – 2017",
+      "detail": "8,000 USD (POSTECH CSE)"
+    },
+    {
+      "title": "National Scholarship for Science and Engineering",
+      "date": "2016 – 2020",
+      "detail": "Full tuition (Korea Student Aid Foundation)"
+    }
+  ],
+  "teaching": [
+    {
+      "title": "University Courses",
+      "entries": [
+        {
+          "title": "[CSED226] Introduction to Data Analysis",
+          "date": "Fall 2023",
+          "detail": "Teaching Assistant, POSTECH"
+        },
+        {
+          "title": "[CSED342] Artificial Intelligence",
+          "date": "Spring 2023",
+          "detail": "Teaching Assistant, POSTECH"
+        },
+        {
+          "title": "[CSED515] Machine Learning",
+          "date": "Spring 2022",
+          "detail": "Teaching Assistant, POSTECH"
+        }
+      ]
+    },
+    {
+      "title": "Corporate Programs",
+      "entries": [
+        {
+          "title": "[Hyundai] Data Scientist Training Program",
+          "date": "Winter 2023, Spring 2024, Summer 2026, Winter 2026",
+          "detail": "Teaching Assistant"
+        },
+        {
+          "title": "[SK] Data Analysis and Machine Learning",
+          "date": "Summer 2025",
+          "detail": "Teaching Assistant"
+        }
+      ]
+    }
+  ]
+}

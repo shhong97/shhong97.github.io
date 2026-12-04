@@ -1,0 +1,20 @@
+---
+import Container from "@components/Container.astro";
+import Link from "@components/Link.astro";
+import { SECTIONS, SITE } from "@consts";
+---
+
+<header>
+  <Container>
+    <div class="flex flex-wrap gap-x-6 gap-y-2 justify-between">
+      <Link href="/" underline={false}>
+        <div class="font-semibold">
+          {SITE.NAME}
+        </div>
+      </Link>
+      <nav aria-label="Sections" class="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm sm:ml-auto">
+        {SECTIONS.map(({ id, label }) => label && <Link href={`/#${id}`}>{label}</Link>)}
+      </nav>
+    </div>
+  </Container>
+</header>

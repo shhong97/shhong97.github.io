@@ -1,0 +1,184 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=0.85in,top=0.75in,bottom=0.75in]{geometry}
+\usepackage{newtxtext,newtxmath}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{needspace}
+\usepackage{enumitem}
+\usepackage{etoolbox}
+\usepackage{fontawesome6}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{accent}{HTML}{1F3B63}
+\definecolor{muted}{HTML}{5A5A5A}
+
+\hypersetup{colorlinks=true, urlcolor=accent, pdftitle={Seungha Hong -- CV},
+            pdfauthor={Seungha Hong}}
+
+\titleformat{\section}
+  {\normalfont\large\bfseries\color{accent}}{}{0em}{}
+  [\vspace{-0.65em}\color{accent}\rule{\textwidth}{0.9pt}]
+\titlespacing*{\section}{0pt}{1.25em}{0.55em}
+
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+
+\newcommand{\entry}[2]{\textbf{#1}\hfill{\color{muted}#2}\par}
+\newcommand{\sub}[1]{{\color{muted}#1}\par\vspace{0.15em}}
+
+\newenvironment{bullets}
+  {\begin{itemize}[leftmargin=1.2em, itemsep=0.15em, topsep=0.25em, parsep=0pt]}
+  {\end{itemize}}
+
+\newenvironment{coursegroup}[1]
+  {\textbf{#1}\par
+   \begin{itemize}[label={}, leftmargin=1.2em, itemsep=0.35em, topsep=0.35em, parsep=0pt]}
+  {\end{itemize}}
+
+\newenvironment{publist}
+  {\begin{list}{}{
+     \setlength{\leftmargin}{5.4em}
+     \setlength{\labelwidth}{5.0em}
+     \setlength{\labelsep}{0.4em}
+     \setlength{\itemsep}{0.65em}
+     \setlength{\parsep}{0pt}
+     \setlength{\topsep}{0.45em}
+   }}
+  {\end{list}}
+
+\newcommand{\pub}[4]{
+  \item[{\color{accent}\bfseries\small #1}]
+  \textbf{#2}\newline #3\notblank{#4}{\newline {\small #4}}{}}
+
+\newcommand{\me}{\underline{Seungha Hong}}
+\newcommand{\coauth}{\textsuperscript{*}}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries Seungha Hong}\\[0.45em]
+  {\color{muted}Ph.D. Candidate, Graduate School of Artificial Intelligence}\\
+  {\color{muted}Pohang University of Science and Technology (POSTECH)}\\[0.5em]
+  \small
+  \href{mailto:shhong97@postech.ac.kr}{{\footnotesize\faEnvelope}\,shhong97@postech.ac.kr}
+  \;$\cdot$\;
+  \href{https://shhong97.github.io/}{{\footnotesize\faGlobe}\,shhong97.github.io}
+  \;$\cdot$\;
+  \href{https://scholar.google.com/citations?user=2VC2ZqgAAAAJ&hl=ko}{{\footnotesize\faGoogleScholar}\,Google Scholar}
+\end{center}
+\vspace{0.4em}
+
+\section{Research Interests}
+My research has focused on efficient, task-specific \textbf{deep learning} methods for
+\textbf{time series forecasting} (TSF). I am now interested in how foundation models can learn from
+time series, text, and other modalities to make forecasts across domains. Ultimately, I aim to move
+forecasting beyond prediction toward reliable decision support: building systems that adapt as
+conditions change, reason about alternative futures, and help people and AI agents make better
+decisions under uncertainty.
+
+\section{Education}
+
+\entry{Pohang University of Science and Technology (POSTECH)}{Mar. 2021 -- Present}
+\sub{Ph.D. Candidate, Graduate School of Artificial Intelligence\\
+     Advisor: Prof. Hwanjo Yu \quad (Expected graduation: Feb. 2027)}
+\vspace{0.5em}
+
+\entry{Pohang University of Science and Technology (POSTECH)}{Mar. 2016 -- Feb. 2021}
+\sub{B.S. in Computer Science and Engineering, \textit{magna cum laude}}
+
+\section{Publications}
+
+\textbf{\normalsize Under Review}
+\begin{publist}
+  \pub{}
+      {GLARE: Global and Local Reconstruction for Time Series Forecasting with Exogenous Variables}
+      {\me, Hwanjo Yu}
+      {}
+
+  \pub{}
+      {SpecMix: Spectral Channel Mixing for Time Series Forecasting with Exogenous Variables}
+      {\me, Sanghwan Jang, Suyeon Kim, Sukang Chae, Hwanjo Yu}
+      {}
+\end{publist}
+
+\vspace{0.7em}
+\textbf{\normalsize 2026}
+\begin{publist}
+  \pub{}
+      {Periodicity-aware Learning for Time Series Analysis}
+      {\me}
+      {Doctoral dissertation, POSTECH}
+
+  \pub{CIKM'26}
+      {Dynamic Spectral Decoupling for Time-Series Forecasting}
+      {Jaehyung Lee, \me, Seongje Lee, Suyeon Kim, Seongku Kang, Hwanjo Yu}
+      {}
+
+  \pub{WWW'26}
+      {Dynamic Multi-period Experts for Online Time Series Forecasting}
+      {\me, Sukang Chae, Suyeon Kim, Sanghwan Jang, Hwanjo Yu}
+      {}
+
+  \pub{AAAI'26}
+      {Harmonic Dataset Distillation for Time Series Forecasting}
+      {\me, Sanghwan Jang, Wonbin Kweon, Suyeon Kim, Gyuseok Lee, Hwanjo Yu}
+      {}
+\end{publist}
+
+\section{Experience}
+
+\entry{Kakao Corp.}{Jul. 2019 -- Dec. 2019}
+\sub{Intern, Recommendation Team}
+\vspace{0.5em}
+
+\entry{EXEM Inc.}{Jul. 2017 -- Aug. 2017}
+\sub{Intern}
+
+\Needspace{6\baselineskip}
+\section{Honors \& Awards}
+\entry{Shin-Il Chun Scholarship}{2018, 2021}
+\sub{4,000~USD}
+\vspace{0.5em}
+
+\entry{Exchange Student Scholarship for Charles University (Czech Republic)}{2020}
+\sub{2,000~USD (POSTECH), 4,000~USD (Woori Bank)}
+\vspace{0.5em}
+
+\entry{PAMTIP Scholarship}{2017}
+\sub{2,000~USD (POSTECH)}
+\vspace{0.5em}
+
+\entry{Global Leadership Program}{2016 -- 2017}
+\sub{8,000~USD (POSTECH CSE)}
+\vspace{0.5em}
+
+\entry{National Scholarship for Science and Engineering}{2016 -- 2020}
+\sub{Full tuition (Korea Student Aid Foundation)}
+
+\section{Teaching}
+\begin{coursegroup}{University Courses}
+  \item \entry{[CSED226] Introduction to Data Analysis}{Fall 2023}
+        \sub{Teaching Assistant, POSTECH}
+  \item \entry{[CSED342] Artificial Intelligence}{Spring 2023}
+        \sub{Teaching Assistant, POSTECH}
+  \item \entry{[CSED515] Machine Learning}{Spring 2022}
+        \sub{Teaching Assistant, POSTECH}
+\end{coursegroup}
+
+\begin{coursegroup}{Corporate Programs}
+  \item \entry{[Hyundai] Data Scientist Training Program}{Winter 2023, Spring 2024, Summer 2026, Winter 2026}
+        \sub{Teaching Assistant}
+  \item \entry{[SK] Data Analysis and Machine Learning}{Summer 2025}
+        \sub{Teaching Assistant}
+\end{coursegroup}
+
+\section{Reference}
+\textbf{Hwanjo Yu}\par
+\sub{Professor, Pohang University of Science and Technology (POSTECH)\\
+     \href{mailto:hwanjoyu@postech.ac.kr}{hwanjoyu@postech.ac.kr}}
+
+\vfill
+{\footnotesize\color{muted}\hfill Last updated: August 2026}
+
+\end{document}

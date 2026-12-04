@@ -1,0 +1,15 @@
+---
+interface Props {
+  entries: { title: string; date: string; detail: string }[];
+}
+const { entries } = Astro.props;
+---
+<ul class="space-y-5">
+  {entries.map(entry => (
+    <li>
+      <p class="text-xs leading-relaxed text-stone-600 dark:text-stone-400">{entry.date}</p>
+      <p class="font-semibold text-stone-900 dark:text-stone-100">{entry.title}</p>
+      <p class="text-sm leading-relaxed">{entry.detail}</p>
+    </li>
+  ))}
+</ul>

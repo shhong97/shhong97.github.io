@@ -1,0 +1,91 @@
+---
+import PageLayout from "@layouts/PageLayout.astro";
+import Container from "@components/Container.astro";
+import CvEntries from "@components/CvEntries.astro";
+import Link from "@components/Link.astro";
+import { HOME, SECTIONS, SITE } from "@consts";
+import portrait from "../assets/portrait.jpeg";
+import cv from "../../resources/cv.pdf?url";
+import profile from "../data/academic.json";
+---
+
+<PageLayout description={HOME.DESCRIPTION}>
+  <Container>
+    <div class="space-y-12 text-stone-700 dark:text-stone-300">
+      <div class="space-y-5">
+        <div class="profile-heading">
+          <div class="self-center sm:self-end">
+            <h1 class="font-serif text-3xl font-semibold tracking-tight text-stone-950 dark:text-stone-50 sm:text-4xl">{SITE.NAME}</h1>
+            <p class="mt-2">Ph.D. Candidate</p>
+          </div>
+          <img src={portrait.src} alt={`Portrait of ${SITE.NAME}`} width={portrait.width} height={portrait.height}
+            class="col-start-2 row-start-1 h-auto w-[clamp(6rem,24vw,9rem)] self-center rounded-sm sm:row-span-2" />
+          <p class="affiliation col-span-full sm:col-span-1 sm:col-start-1 sm:row-start-2">
+            Graduate School of Artificial Intelligence<br />
+            <abbr class="no-underline" title="Pohang University of Science and Technology">POSTECH</abbr>
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          <a class="underline underline-offset-2" href={cv} data-astro-reload>CV (PDF)</a>
+          <Link href={SITE.SCHOLAR} external>Google Scholar</Link>
+          <Link href={`mailto:${SITE.EMAIL}`}>{SITE.EMAIL}</Link>
+        </div>
+      </div>
+
+      {SECTIONS.map(section => (
+        <section id={section.id}>
+          <h2>{section.title}</h2>
+          {section.id === "about" && (
+            <article class="space-y-4">
+              <p>Hi, I am Seungha Hong, a Ph.D. candidate in the Graduate School of Artificial Intelligence
+                at POSTECH. I am a member of the Data Intelligence Lab (<Link href="https://di.postech.ac.kr/" external>DI Lab</Link>),
+                advised by Prof. <Link href="https://di.postech.ac.kr/di/mem/professor.do" external>Hwanjo Yu</Link>.</p>
+              <p>My research has focused on efficient, task-specific <strong>deep learning</strong>
+                methods for <strong>time series forecasting</strong> (TSF). I am now interested in how foundation
+                models can learn from time series, text, and other modalities to make forecasts across domains.
+                Ultimately, I aim to move forecasting beyond prediction toward reliable decision support: building
+                systems that adapt as conditions change, reason about alternative futures, and help people and AI
+                agents make better decisions under uncertainty.</p>
+            </article>
+          )}
+          {section.id === "publications" && profile.publications.map(group => (
+            <div class="subgroup">
+              <h3>{group.title}</h3>
+              <ol class="space-y-5">
+                {group.papers.map(paper => (
+                  <li>
+                    <p class="font-serif font-semibold text-stone-900 dark:text-stone-100">{paper.title}</p>
+                    <p class="text-sm leading-relaxed">
+                      {paper.authors.map((author, i) => (
+                        <>{i > 0 && ", "}{author === SITE.NAME ? <u class="underline-offset-2">{author}</u> : author}</>
+                      ))}
+                    </p>
+                    {paper.venue && <p class="text-xs leading-relaxed text-stone-600 dark:text-stone-400">{paper.venue}</p>}
+                  </li>
+                ))}
+              </ol>
+            </div>
+          ))}
+          {section.id === "teaching" && profile.teaching.map(group => (
+            <div class="subgroup">
+              <h3>{group.title}</h3>
+              <div class="pl-4"><CvEntries entries={group.entries} /></div>
+            </div>
+          ))}
+          {(section.id === "education" || section.id === "experience" || section.id === "honors") && (
+            <CvEntries entries={profile[section.id]} />
+          )}
+        </section>
+      ))}
+    </div>
+  </Container>
+</PageLayout>
+
+<style>
+  .profile-heading { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.5rem 1rem; }
+  .affiliation { text-wrap: balance; }
+  section { @apply scroll-mt-28; }
+  h2 { @apply mb-5 border-t border-stone-300 pt-5 font-serif text-2xl font-semibold text-stone-950 dark:border-stone-700 dark:text-stone-50; }
+  h3 { @apply mb-3 text-sm font-semibold text-stone-700 dark:text-stone-300; }
+  .subgroup + .subgroup { @apply mt-7; }
+</style>
